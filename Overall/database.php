@@ -7,10 +7,10 @@ class Database
         server with default setting (user 'root' with no password) */
 
         //webserver
-        $host = '10.64.18.209';
-        $username = 'admin-ticket';
-        $password = 'IT$C20!7ts';
-        $database = 'ita_prod';
+        $host = '';
+        $username = '';
+        $password = '';
+        $database = '';
 
         /* Attempt to connect to MySQL database */
         $db_link = mysqli_connect($host, $username, $password, $database);
