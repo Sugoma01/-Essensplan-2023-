@@ -1,0 +1,233 @@
+@font-face {
+    font-family: OpenSans;
+    src: url(../Fonts/Opensans/static/OpenSans_Condensed-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    -webkit-font-smoothing: antialiased;
+    text-decoration: none;
+    color: #000;
+}
+
+/* transition */
+body,div.Header img:hover,div#contend img,div#contend img:hover,.imgIsBig,.imgIsBig:hover{
+    transition: 250ms ease-in-out;
+}
+
+/* Header */
+div.Header {
+    width: 100%;
+    height: 9%;
+    background-color: rgba(255, 172, 55, 0.96);
+    font-family: OpenSans;
+    position: fixed;
+    z-index: 999999999;
+}
+
+div.HeaderRight {
+    position: fixed;
+    width: 50%;
+    font-size: 3.75vh;
+    left: 20vh;
+    top: 1.25vh;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+div.HeaderLeft {
+    position: fixed;
+    width: 10%;
+    font-size: 3vh;
+    width: 7.5%;
+    height: 8%;
+    filter: drop-shadow(1px 1px 1px #000000);
+}
+
+div.Header img {
+    max-height: 8vw;
+    max-height: 98%; 
+    padding-top: 1.22vh;
+}
+div.Header img:hover {
+    scale: 1.05;
+    cursor:pointer;
+}
+
+
+/* Main */
+div#Container {
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+
+/* Nav Elelement */
+div#Nav {
+    padding-left: 1vh;
+    height: 4%;
+    width: 100%;
+    background-color: #012F51;
+    position: fixed;
+    top: 9%;
+    z-index: 999;
+}
+#Nav * {
+    float: left!important;
+    width: 10%!important;
+    position: relative!important;
+}
+
+div#Nav button{
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 1vw;
+    margin-Top: 1vh;
+    width: 100%;
+    color: rgb(207, 207, 207);
+    background-color: #012F51;
+}
+div#Nav button:hover {
+    font-weight: bold;
+    transition: 200ms ease-out;
+    background-color: #00223c;
+    cursor: pointer;
+}
+.visible, .visible * {
+    transition: 400ms ease-out;
+}
+
+.hidden, .hidden *{
+    margin: 0 !important;
+    height: 0.5vh !important;
+    font-size: 0vh !important;
+    transition: 400ms ease-in-out;
+    background-color: #012e51cc;
+}
+
+
+/* Centre Elelement */
+div#contend {
+    width: 79.5%;
+    min-height: 80%;
+    height: auto;
+    z-index: 0;
+    padding-left: 9%;
+    padding-Top: 15vh;
+    float: left;
+}
+
+div#contend *{
+    font-family: sans-serif;
+    margin-bottom: 1.2vh;
+}
+
+div#contend p{
+    font-size: 2.2vh;
+}
+div#contend img{
+    z-index: 1;
+    max-height: 15vw;
+    position: relative;
+    border: 0.5vh #000 solid;
+    width: auto;
+    margin-right: -0.5vh ;
+}
+div#contend img:hover{
+    z-index: 2;
+    scale: 1.02;
+    cursor:-webkit-zoom-in;
+}
+.imgIsBig{
+    z-index: 9999!important;
+    scale: 2;
+    position: fixed !important;
+    display: block !important;
+    margin: 0!important;
+    top: 35vh !important;
+    left: 85vh !important;
+    bottom: 4vh !important;
+    right: 85vh !important;
+    filter: none !important;;
+}
+.imgIsBig:hover{
+    z-index: 99!important;
+    scale: 2!important;
+    cursor:-webkit-zoom-out!important;
+}
+
+h3 {
+    font-size: 4vh;
+    font-weight: bolder;
+}
+h4 {
+    font-size: 2.5vh;
+    font-weight: bold;
+}
+h5 {
+    margin-top: -1vh;
+    font-size: 1.5vh;
+    font-weight: bold;
+}
+
+/* Right Element */
+div#right {
+    width: 8%;
+    z-index: 9;
+    position: fixed !important;
+    left: 91%;
+    top: 13%;
+}
+
+#buttonTop{
+    filter: opacity(0.1);
+    position: fixed;
+    bottom: 6vh;
+    right: 4vw;
+    scale: 3;
+    font-family: OpenSans;
+    user-select: none;
+    cursor: pointer;
+}
+#buttonTop:hover{
+    filter: opacity(0.5);
+    scale: 5;
+}
+
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 12px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #e4e4e4;
+  }
+  ::-webkit-scrollbar-thumb {
+    border-radius: 400vh;
+    background: #a7a6a6;
+    scroll-behavior: smooth;
+    scroll-margin-top: 1000px;
+  } 
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6c6c6c;
+  }
+  /* SCROLLBAR END */
+
+
+  @media only screen and (max-width: 900px) {
+    body {
+      background-color: lightblue;
+    }
+    div#Nav {
+        height: auto !important;
+    }
+    div#Nav *{
+        font-size: 70% !important;
+        text-wrap:stable !important;;
+    }
+    *
+    h2{
+        text-wrap:nowrap ;
+    }
+  }

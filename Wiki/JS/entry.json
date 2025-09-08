@@ -1,0 +1,44 @@
+{
+    "Startseite": [
+        "<h3>Wilkommen im Speiseplan Wiki des Berufsbildungswerk Bugenhagen</h3>",
+        "<p>Hier finden Sie Verschieden Einträge die Ihnen Bendienung der Essensplan Webseite erklären.</p>"
+    ],
+    "Benutzer-Seite": [
+        "<h3>Benutzer-Seite</h3>"
+        ,"<h4>Grundlagen</h4>"
+        ,"<p>Auf der Benutzer-Seite können Teilnehmende den Spieseplan der derzeitigen Woche betrachten. Sie erhalten außerdem die Möglichkeit, eine Oberfläche mit erweiterten Information (wie z.B.: Bilder, Allergene) über ein Gericht erscheinen zu lassen, um mehr über ein Gericht zu erfahren, indem sie auf das Gericht ihrer begerde dürcken. </p>"
+        ,"<img src='IMG/Benutzerseite_Oeffen_des_Overlays_1.png' alt=''>"
+        ,"<img src='IMG/Benutzerseite_Oeffen_des_Overlays_2.png' alt=''>"
+        ,"<h5>Öffnen der Oberfläche </h5>"
+    ],
+    "Speiseplan-Manager": [
+        "<h3>Speiseplan-Manager</h3>"
+        ,"<h4>Tabelle mit Gerichte füllen</h4>"
+        ,"<p>Um die Tabelle mit Gerichten zu befüllen, klicken wir auf den Tag, den wir mit einen Gericht befüllen wollen. Das öffnet ein Pop-Up Fenster wo wir dann ein Gericht + Desserts auswählen können</p>"
+        ,"<img src='IMG/Speiseplan.png' alt='Speiseplan'>"
+        ,"<img src='IMG/Speiseplan_Open_Overlay.png' alt='Speiseplan Overlay'>"
+        ,"<h5>Öffnen der Oberfläche zur auswahl von Gerichten </h5>"
+        ,"<br>","<br>"
+        ,"<h4>Gerichte erstellen oder bearbeiten</h4>"
+        ,"<p>Um ein neues Gericht zu erstellen, zu bearbeiten oder zu löschen, klicken wir auf den 'Gerichte/Zutaten bearbeiten' Knopf. Der Knopf befindet sich über der Tabelle und unter dem Header.</p>"
+        ,"<img src='IMG/Speiseplan_Open_EditOverlay.png' alt='Edit Overlay Gericht Erstellen'>"
+        ,"<img src='IMG/Speiseplan_Open_EditOverlay2.png' alt='Edit Overlay Gericht Bearbeiten'>"
+        ,"<h5>Öffnen der Oberfläche zum erstellen/bearbeiten von Gerichten </h5>"
+        ,"<p>Mit den großen Pfeile links und rechts können Sie innerhalb der Gericht- / Zutatenfenster zwischen den Registern wechseln.</p>"
+        ,"<br>","<br>"
+        ,"<h4>Zutaten erstellen oder bearbeiten</h4>"
+        ,"<p>Um eine neue Zutat zu erstellen, zu bearbeiten oder zu löschen, klicken wir auf den 'Gerichte/Zutaten bearbeiten' Knopf. Der Knopf befindet sich über der Tabelle und unter dem Header.</p>"
+        ,"<img src='IMG/Speiseplan_Open_EditOverlay3.png' alt='Edit Overlay Zutat Erstellen'>"
+        ,"<img src='IMG/Speiseplan_Open_EditOverlay4.png' alt='Edit Overlay Zutat Bearbeiten'>"
+        ,"<h5>Öffnen der Oberfläche zum erstellen/bearbeiten von Zutaten </h5>"
+        ,"<p>Auf der oberen Seite des Overlay kann man zwischen Gerichte-/ und Zutatenfenster wechseln.</p>"
+        ,"<p> Mit den großen Pfeile links und rechts können Sie innerhalb der Gericht- / Zutatenfenster zwischen den Registern wechseln.</p>"
+        ,"<br>","<br>","<br>","<br>","<br>","<br>"
+    ],
+    "PDF Exportieren": [
+        "<h3>PDF Exportieren</h3>",
+        "<p>Sie können den Speiseplan der aktuellen Wochen als PDF Exportieren, indem Sie den 'Exportieren' Knopf dürcken. Alternativ müssen Sie dann den 'PDF Download' -Knopf Drücken, da das Automatische Herrunterladen von PDFs von einigen Brosern Blockiert wird.</p>"
+        ,"<img src='IMG/ToPdf_Opener_1.png' alt='PDF-Knopf auf der Speiseplan-Manager-Webseite'>"
+        ,"<h5>Knopf zum PDF-Export</h5>"
+    ]
+}

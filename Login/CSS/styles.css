@@ -1,0 +1,185 @@
+/* RGB EFFECT */
+
+.rgb-animate {
+	animation-duration: 10s;
+	animation-iteration-count: infinite;
+	animation-name: rgb_anim;
+}
+
+/* RGB ANIMATION EFFECT */
+
+@keyframes rgb_anim {
+	from {
+		filter: hue-rotate(0deg);
+	}
+	50% {
+		filter: hue-rotate(360deg);
+	}
+	to {
+		filter: hue-rotate(0deg);
+	}
+}
+
+/* CSS */
+
+* {
+	color: white;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	margin: 0;
+	padding: 0;
+    overflow: hidden;
+}
+
+.content {
+	align-content: center;
+	align-items: center;
+	background: black;
+	display: flex;
+	flex-flow: column;
+	justify-content: center;
+	min-height: 100vh;
+}
+
+.content:last-child {
+	background: #0004ff; /* fallback for old browsers */
+	background: -webkit-linear-gradient(
+		to right bottom,
+		#ff6600,
+		#0004ff
+	); /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(
+		to right bottom,
+		#ff6600,
+		#0004ff
+	); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+a {	text-decoration: none; }
+
+.btn {
+	padding: 20px 45px;
+	background: #ff6600; /* fallback for old browsers */
+	background: -webkit-linear-gradient(
+		to right bottom,
+		#0004ff,
+		#ff6600
+	); /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(
+		to right bottom,
+		#0004ff,
+		#ff6600
+	); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+body {
+    background-color: antiquewhite;
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0 auto;
+}
+
+#class_wrapper {
+    background-color: rgba(69, 38, 38, 0.6);
+    border-radius: 10px;
+    height: 500px;
+    margin: 130px auto;
+    padding-top: 50px;
+    text-align: center;
+    width: 500px;
+}
+
+#wrapper {
+    background-color: rgba(69, 38, 38, 0.6);
+    border-radius: 10px;
+    height: 600px;
+    margin: 130px auto;
+    padding-top: 50px;
+    text-align: center;
+    width: 500px;
+}
+
+.tabcontenthidden { display: none; }
+
+.tabcontentshown { display: wrap; }
+
+.icon {
+    filter: invert(1);
+    margin-top: -300px;
+    position: relative;
+    right: 95px;
+    scale: 50%;
+    top: 56px;
+}
+
+input { color: rgb(0, 0, 0); }
+
+img { border-radius: 5px; }
+
+#form { text-align: center; }
+
+input[type="text"], input[type="password"] {
+    border-radius: 5px;
+    font-size: 18px;
+    height: 50px;
+    margin-bottom: 15px;
+    padding-left: 5px;
+    width: 290px;
+}
+
+#classes {
+    border-radius: 5px;
+    font-size: 18px;
+    height: 50px;
+    margin-bottom: 15px;
+    padding-left: 5px;
+    width: 290px;
+}
+
+label { float: left; }
+
+#select_wrapper {
+    margin: 0px 100px;
+    text-align: center;
+    width: 300px;
+}
+
+#select{
+    font-size: 18px;
+    height: 50px;
+    margin-bottom: 15px;
+    padding-left: 5px;
+    width: 300px;
+}
+
+.button {
+    background-color: gray;
+    border-radius: 5px;
+    border: silver solid 1px;
+    color: #fff;
+    font-size: 20px;
+    height: 50px;
+    opacity: 0.7;
+    width: 150px;
+}
+
+.button:hover {
+    cursor: pointer;
+    opacity: 1;
+}
+
+#Logo:hover {
+    cursor: pointer;
+    scale: 1.5;
+    transition-duration: 300ms;
+}
+
+#CapsWarning {
+    background-color: #0dff00;
+    color: red;
+    display: none;
+    margin: auto;
+    padding: 5px;
+    width: 257px;
+}

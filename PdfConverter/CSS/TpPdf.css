@@ -1,0 +1,59 @@
+
+* {
+    font-family: 'Lato-Regular', 'normal';
+    overflow: hidden!important;
+}
+
+
+table {font-size: 0;}
+
+#Bottum {
+    float: right;
+    margin-right: 5vw;
+}
+
+
+.pdfbutRowlite{
+    align-items: center;
+    display: flex;
+    height: 30%;
+    justify-content: center;
+    font-size: 5vh;
+}
+.inputKw{
+    font-size: 5vh;
+    font-size: 2.66vh;
+    height: 7vh;
+    width: 10vw;
+    text-align: center;
+    margin-right: 1vw;
+    background-color: rgb(231, 229, 229);
+}
+input.inputKw{
+    width: 4vh;
+    min-width: max-content;
+    font-weight: 500;
+    background-color: rgb(243, 239, 239);
+}
+button.inputKw{
+    font-size: 3.5vh;
+    width: 5vw;
+}
+.inputKw:hover{
+    background-color: rgb(255, 255, 255);
+}
+
+.pdfbutRow{
+    align-items: center;
+    display: flex;
+    height: 30%;
+    justify-content: center;
+}
+.pdfbutRow p{
+    font-size: 4vh;
+    font: optional;
+    margin: 10vh 0vh 0vh 0vh;
+}
+
+
+.red,.yellow,.green,.gray{}
